@@ -1,0 +1,25 @@
+
+EDA INSIGHTS SUMMARY
+=====================
+Dataset size: 569 rows, 30 features
+Missing values: 0 (none found)
+
+Class balance:
+- Benign: 357 samples (62.7%)
+- Malignant: 212 samples (37.3%)
+-> Dataset is moderately imbalanced (more benign cases).
+
+Top 5 features most correlated with diagnosis:
+worst concave points    0.793566
+worst perimeter         0.782914
+mean concave points     0.776614
+worst radius            0.776454
+mean perimeter          0.742636
+
+Key observation:
+- Features like 'mean concave points', 'mean perimeter', and 'mean radius'
+  show strong correlation with diagnosis, meaning larger and more irregular
+  cell shapes are strong indicators of malignancy.
+- Malignant tumors consistently show higher values for size-related and
+  concavity-related features compared to benign tumors (seen clearly in boxplots).
+- No missing data was found, so no imputation was required.
